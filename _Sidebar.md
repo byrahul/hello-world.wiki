@@ -1,7 +1,7 @@
 [Home](https://github.com/byrahul/hello-world/wiki)
 
-[Hello 1]
+[Hello 1](https://github.com/byrahul/hello-world/wiki/Hello-1)
 
-[Hello 2]
+[Hello 2](https://github.com/byrahul/hello-world/wiki/Hello-2)
 
-[Appendix]
+[Appendix](https://github.com/byrahul/hello-world/wiki/Additional-Info)
