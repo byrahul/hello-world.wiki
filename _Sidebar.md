@@ -1,6 +1,7 @@
-Home
-Hello 1
+[Home]
 
-Hello 2
+[Hello 1]
 
-Appendix
+[Hello 2]
+
+[Appendix]
